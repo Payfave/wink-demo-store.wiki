@@ -7,6 +7,6 @@
 ***
 
 
-* **Prod** : Release Planned 15-04-2023 
+* **Prod** : Release Planned 19-06-2023 
 
 <script type="text/javascript" async="" integrity="TBD" crossorigin="anonymous" src="https://www.winkpayments.io/jssdk/vTBD/winkpayment.js"></script>
