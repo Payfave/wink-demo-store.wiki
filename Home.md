@@ -1,7 +1,7 @@
 
 * **Sandbox** : Release 21-Jun-2023 
 
-<script type="text/javascript" async="" integrity="sha256-5fR8NtRBycfU7Dmj8YZNgiZGk2wVznVB2+sjNQOHRc4=" crossorigin="anonymous" src="https://stage.winkpayments.io/jssdk/v0.4-internal/winkpayment.js"></script> 
+<script type="text/javascript" async="" crossorigin="anonymous" src="https://stage.winkpayments.io/jssdk/v0.4-internal/winkpayment.js"></script> 
 
 
 ***
@@ -9,4 +9,4 @@
 
 * **Prod** : Release Planned 06-Nov-2023 
 
-<script src="https://www.winkpayments.io/jssdk/v0.4/winkpayment.js" integrity="sha256-ETJO8Q8QzBWZukl//Fl6XGpngZw5qy1YP5iacrHF5d0=" crossorigin="anonymous"></script>
+<script type="text/javascript" async="" src="https://www.winkpayments.io/jssdk/v0.4/winkpayment.js" crossorigin="anonymous"></script>
