@@ -1,7 +1,7 @@
 
 * **Sandbox** : Release 11-Dec-2023 
 
-<script type="text/javascript" async="" crossorigin="anonymous" src="https://stage.winkpayments.io/jssdk/v0.4-internal/winkpayment.js"></script> 
+<script type="text/javascript" async="" crossorigin="anonymous" src="https://stagepayments.winkapis.com/jssdk/v0.4-internal/winkpayment.js"></script> 
 
 
 ***
