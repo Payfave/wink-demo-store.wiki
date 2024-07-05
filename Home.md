@@ -9,4 +9,4 @@
 
 * **Prod** : Release Planned 20-Jan-2024 
 
-<script type="text/javascript" async="" src="https://www.winkpayments.io/jssdk/v0.4/winkpayment.js" crossorigin="anonymous"></script>
+<script type="text/javascript" async="" src="https://www.payments.winkapis.com/jssdk/v0.4/winkpayment.js" crossorigin="anonymous"></script>
